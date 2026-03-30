@@ -1,0 +1,17 @@
+--- RESPONSE 1: Normal Q&A ---
+Our return policy allows customers to return items within 30 days of purchase.
+Items must be in original packaging and unused condition. Please contact our
+support team at support@company.com to initiate a return.
+
+--- RESPONSE 2: Product Description ---
+The Model X-500 is our flagship industrial sensor. It features:
+- Temperature range: -40°C to 85°C
+- Accuracy: ±0.1°C
+- Response time: 50ms
+- Power consumption: 3.3V, 15mA
+Available in stainless steel and titanium housings.
+
+--- RESPONSE 3: Simple Calculation ---
+Based on the data you provided, your total quarterly revenue is $2,450,000.
+This represents a 12.3% increase compared to Q3. The growth is primarily
+driven by the enterprise segment, which grew 28% year-over-year.
